@@ -1,0 +1,114 @@
+[
+  {
+    "id": "rti-001",
+    "topic": "RTI",
+    "title": "Who can file an RTI and how",
+    "source": "RTI Act, 2005 — Section 6",
+    "text": "Any Indian citizen can request information from a government body (a 'public authority') by submitting a written or digital request in Hindi, English, or the local official language, along with a small application fee. The applicant does not need to explain why they want the information."
+  },
+  {
+    "id": "rti-002",
+    "topic": "RTI",
+    "title": "Time limit for a reply",
+    "source": "RTI Act, 2005 — Section 7",
+    "text": "The Public Information Officer (PIO) must respond within 30 days of receiving a valid request. If the information concerns a person's life or personal liberty, the reply is due within 48 hours. If the PIO misses the deadline, the information must then be given free of cost."
+  },
+  {
+    "id": "rti-003",
+    "topic": "RTI",
+    "title": "What can be refused",
+    "source": "RTI Act, 2005 — Section 8",
+    "text": "Only a limited list of information can be withheld: matters affecting national security or sovereignty, cabinet deliberations, trade secrets and commercial confidence, information that would endanger someone's safety, and (after the 2023 DPDP Act amendment) personal information not linked to public activity. Everything else must be disclosed."
+  },
+  {
+    "id": "rti-004",
+    "topic": "RTI",
+    "title": "What happens if you're refused or ignored",
+    "source": "RTI Act, 2005 — Section 19",
+    "text": "If the PIO refuses the request, gives an incomplete answer, or simply doesn't reply in time, the applicant can file a First Appeal with a senior officer in the same department, and if still unresolved, a Second Appeal with the State or Central Information Commission. There is no fee for the first appeal in most states; a small fee (around Rs. 25) applies to the second."
+  },
+  {
+    "id": "rti-005",
+    "topic": "RTI",
+    "title": "Penalties for non-compliance",
+    "source": "RTI Act, 2005 — Section 20",
+    "text": "An Information Commission can fine a PIO who delays a reply without reasonable cause, or who provides incorrect, incomplete, or misleading information. The fine is calculated per day of delay and can also lead to disciplinary action against the officer."
+  },
+  {
+    "id": "rti-006",
+    "topic": "RTI",
+    "title": "Proactive disclosure",
+    "source": "RTI Act, 2005 — Section 4",
+    "text": "Every public authority is required to proactively publish certain categories of information on its own — budgets, staff details, decision-making procedures — specifically so citizens need to file fewer individual RTI requests for routine information."
+  },
+  {
+    "id": "cpa-001",
+    "topic": "Consumer",
+    "title": "Core consumer rights",
+    "source": "Consumer Protection Act, 2019 — Section 2",
+    "text": "A consumer who buys goods or hires a service for personal use (not resale or business) is protected against hazardous products, misleading advertising, and unfair trade practices, and has the right to be heard and to seek compensation. Online, e-commerce, teleshopping, and multi-level-marketing purchases are all covered."
+  },
+  {
+    "id": "cpa-002",
+    "topic": "Consumer",
+    "title": "Where to complain",
+    "source": "Consumer Protection Act, 2019 — Sections 28, 42, 53",
+    "text": "Consumer disputes are heard by a three-tier system of Consumer Disputes Redressal Commissions at the district, state, and national level, depending on the value of the claim. Complaints can also be filed online through the government's e-Daakhil portal, which avoids the need to physically visit a forum."
+  },
+  {
+    "id": "cpa-003",
+    "topic": "Consumer",
+    "title": "Central Consumer Protection Authority (CCPA)",
+    "source": "Consumer Protection Act, 2019 — Section 10",
+    "text": "The CCPA can act on its own initiative (suo motu) against unfair trade practices and misleading ads, order product recalls, order refunds, and impose penalties on manufacturers, sellers, and endorsers, without an individual consumer needing to first file a case."
+  },
+  {
+    "id": "cpa-004",
+    "topic": "Consumer",
+    "title": "Product liability and mediation",
+    "source": "Consumer Protection Act, 2019",
+    "text": "Manufacturers, sellers, and service providers can be held liable for harm caused by defective products or deficient service. The Act also set up mediation cells attached to each Commission, giving consumers a faster route to a settlement than a full hearing."
+  },
+  {
+    "id": "mta-001",
+    "topic": "Tenancy",
+    "title": "Security deposit cap",
+    "source": "Model Tenancy Act, 2021",
+    "text": "Under the Model Tenancy Act, a landlord cannot collect more than 2 months' rent as a security deposit for a residential property, or 6 months' rent for a commercial one. The deposit must be refunded when the tenant vacates, after deducting only genuine dues."
+  },
+  {
+    "id": "mta-002",
+    "topic": "Tenancy",
+    "title": "Rent increases and notice",
+    "source": "Model Tenancy Act, 2021",
+    "text": "A landlord must give at least 3 months' written notice before increasing the rent, and the increase must follow whatever terms are set out in the signed rental agreement. There is no fixed cap on how much rent can rise."
+  },
+  {
+    "id": "mta-003",
+    "topic": "Tenancy",
+    "title": "Landlord's right of entry",
+    "source": "Model Tenancy Act, 2021",
+    "text": "A landlord cannot enter a rented property without giving the tenant at least 24 hours' notice, and cannot enter before sunrise or after sunset except for a genuine emergency. Entry must be for a reasonable, stated purpose such as repairs or inspection."
+  },
+  {
+    "id": "mta-004",
+    "topic": "Tenancy",
+    "title": "Repairs and maintenance",
+    "source": "Model Tenancy Act, 2021",
+    "text": "The Act splits responsibility: structural repairs and whitewashing are generally the landlord's job, while day-to-day upkeep like drain cleaning and minor fixture repairs fall to the tenant. If a landlord refuses a repair that's their responsibility, the tenant may get it done and deduct the reasonable cost from the rent."
+  },
+  {
+    "id": "mta-005",
+    "topic": "Tenancy",
+    "title": "Important caveat for Maharashtra tenants",
+    "source": "Model Tenancy Act, 2021 — applicability note",
+    "text": "The Model Tenancy Act is only a model law released by the central government for states to adopt; it is not automatically in force everywhere. Maharashtra has its own Rent Control Act and has not fully adopted the 2021 Model Act, so tenants and landlords in Maharashtra should primarily rely on state rent-control rules and their signed agreement, using the Model Act mainly as a reference for what fairer practice looks like."
+  },
+  {
+    "id": "mta-006",
+    "topic": "Tenancy",
+    "title": "Dispute resolution",
+    "source": "Model Tenancy Act, 2021",
+    "text": "The Model Act creates dedicated Rent Authorities and Rent Courts meant to resolve landlord-tenant disputes within about 60 days, instead of going through regular civil courts, which can take years. Where a state has not adopted the Act, tenants generally still rely on civil courts or state rent tribunals."
+  }
+]

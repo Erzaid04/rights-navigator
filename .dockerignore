@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.git/
+.gitignore
+data/corpus_embeddings.npy
+.env

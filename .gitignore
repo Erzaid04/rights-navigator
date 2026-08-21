@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/corpus_embeddings.npy
+venv/
+.venv/
+.env
