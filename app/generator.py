@@ -64,11 +64,15 @@ def _generate_ollama(system_prompt: str, user_prompt: str, temperature: float) -
     return resp.json().get("response", "").strip()
 
 
-def _generate_groq(system_prompt: str, user_prompt: str, temperature: float) -> str:
+def _generate_groq(
+    system_prompt: str,
+    user_prompt: str,
+    temperature: float
+) -> str:
+
     if not GROQ_API_KEY:
         raise GenerationError(
-            "GROQ_API_KEY is not set. Add it as an environment variable "
-            "(or a Space secret, if deployed) to use LLM_PROVIDER=groq."
+            "GROQ_API_KEY is not set. Add it as an environment variable."
         )
 
     payload = {
@@ -79,13 +83,30 @@ def _generate_groq(system_prompt: str, user_prompt: str, temperature: float) -> 
         ],
         "temperature": temperature,
     }
-    headers = {"Authorization": f"Bearer {GROQ_API_KEY}"}
+
+    headers = {
+        "Authorization": f"Bearer {GROQ_API_KEY}",
+        "Content-Type": "application/json",
+    }
 
     try:
-        resp = requests.post(GROQ_URL, json=payload, headers=headers, timeout=60)
-        resp.raise_for_status()
+        resp = requests.post(
+            GROQ_URL,
+            json=payload,
+            headers=headers,
+            timeout=60
+        )
+
+        if not resp.ok:
+            raise GenerationError(
+                f"Groq API returned {resp.status_code}: {resp.text}"
+            )
+
     except requests.exceptions.RequestException as e:
-        raise GenerationError(f"Groq request failed: {e}") from e
+        raise GenerationError(
+            f"Groq request failed: {e}"
+        ) from e
 
     data = resp.json()
+
     return data["choices"][0]["message"]["content"].strip()
