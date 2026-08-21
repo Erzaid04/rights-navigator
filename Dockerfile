@@ -10,7 +10,7 @@ COPY . .
 # Deployed builds use the hosted Groq API, not local Ollama (which isn't
 # reachable from a hosted service). Set GROQ_API_KEY as an environment
 # variable on the host — never bake API keys into the image itself.
-ENV LLM_PROVIDER=groq
+ENV RETRIEVER_BACKEND=tfidf
 
 # Render (and most PaaS Docker hosts) assign the port to listen on via
 # the PORT environment variable at runtime rather than a fixed port —
